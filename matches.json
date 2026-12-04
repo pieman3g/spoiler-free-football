@@ -1,11 +1,71 @@
 [
   {
-    "id": "401878749",
-    "teams": "Fulham at Tottenham Hotspur",
-    "date": "2026-12-03",
+    "id": "401879213",
+    "teams": "Liverpool at Chelsea",
+    "date": "2026-12-05",
     "score": "vs",
-    "status": "Thu, December 3rd at 3:00 PM EST",
-    "highlightUrl": "https://www.youtube.com/results?search_query=Fulham%20at%20Tottenham%20Hotspur%20highlights",
+    "status": "Sat, December 5th at 7:30 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Liverpool%20at%20Chelsea%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879216",
+    "teams": "Hull City at AFC Bournemouth",
+    "date": "2026-12-05",
+    "score": "vs",
+    "status": "Sat, December 5th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Hull%20City%20at%20AFC%20Bournemouth%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879215",
+    "teams": "Crystal Palace at Aston Villa",
+    "date": "2026-12-05",
+    "score": "vs",
+    "status": "Sat, December 5th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Crystal%20Palace%20at%20Aston%20Villa%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879211",
+    "teams": "Ipswich Town at Leeds United",
+    "date": "2026-12-05",
+    "score": "vs",
+    "status": "Sat, December 5th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Ipswich%20Town%20at%20Leeds%20United%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879210",
+    "teams": "Coventry City at Manchester United",
+    "date": "2026-12-05",
+    "score": "vs",
+    "status": "Sat, December 5th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Coventry%20City%20at%20Manchester%20United%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401878747",
+    "teams": "Brighton & Hove Albion at Nottingham Forest",
+    "date": "2026-12-05",
+    "score": "vs",
+    "status": "Sat, December 5th at 12:30 PM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Brighton%20%26%20Hove%20Albion%20at%20Nottingham%20Forest%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879214",
+    "teams": "Manchester City at Brentford",
+    "date": "2026-12-05",
+    "score": "vs",
+    "status": "Sat, December 5th at 3:00 PM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Manchester%20City%20at%20Brentford%20highlights",
     "upvotes": 0,
     "downvotes": 0
   }
