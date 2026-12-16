@@ -1,11 +1,51 @@
 [
   {
-    "id": "401879205",
-    "teams": "Tottenham Hotspur at Hull City",
-    "date": "2026-12-14",
-    "score": "2 - 0",
-    "status": "FT",
-    "highlightUrl": "https://www.youtube.com/results?search_query=Tottenham%20Hotspur%20at%20Hull%20City%20highlights",
+    "id": "401879203",
+    "teams": "Newcastle United at Brentford",
+    "date": "2026-12-19",
+    "score": "vs",
+    "status": "Sat, December 19th at 7:30 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Newcastle%20United%20at%20Brentford%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401878740",
+    "teams": "Coventry City at AFC Bournemouth",
+    "date": "2026-12-19",
+    "score": "vs",
+    "status": "Sat, December 19th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Coventry%20City%20at%20AFC%20Bournemouth%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879201",
+    "teams": "Fulham at Leeds United",
+    "date": "2026-12-19",
+    "score": "vs",
+    "status": "Sat, December 19th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Fulham%20at%20Leeds%20United%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879199",
+    "teams": "Hull City at Manchester City",
+    "date": "2026-12-19",
+    "score": "vs",
+    "status": "Sat, December 19th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Hull%20City%20at%20Manchester%20City%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879200",
+    "teams": "Tottenham Hotspur at Liverpool",
+    "date": "2026-12-19",
+    "score": "vs",
+    "status": "Sat, December 19th at 12:30 PM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Tottenham%20Hotspur%20at%20Liverpool%20highlights",
     "upvotes": 0,
     "downvotes": 0
   }
