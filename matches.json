@@ -1,11 +1,71 @@
 [
   {
-    "id": "401879202",
-    "teams": "Aston Villa at Chelsea",
-    "date": "2026-12-21",
-    "score": "0 - 2",
-    "status": "FT",
-    "highlightUrl": "https://www.youtube.com/results?search_query=Aston%20Villa%20at%20Chelsea%20highlights",
+    "id": "401878737",
+    "teams": "Leeds United at Aston Villa",
+    "date": "2026-12-26",
+    "score": "vs",
+    "status": "Sat, December 26th at 7:30 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Leeds%20United%20at%20Aston%20Villa%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879197",
+    "teams": "Sunderland at Everton",
+    "date": "2026-12-26",
+    "score": "vs",
+    "status": "Sat, December 26th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Sunderland%20at%20Everton%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401878734",
+    "teams": "Brighton & Hove Albion at Fulham",
+    "date": "2026-12-26",
+    "score": "vs",
+    "status": "Sat, December 26th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Brighton%20%26%20Hove%20Albion%20at%20Fulham%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879196",
+    "teams": "Brentford at Ipswich Town",
+    "date": "2026-12-26",
+    "score": "vs",
+    "status": "Sat, December 26th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Brentford%20at%20Ipswich%20Town%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401878731",
+    "teams": "AFC Bournemouth at Tottenham Hotspur",
+    "date": "2026-12-26",
+    "score": "vs",
+    "status": "Sat, December 26th at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=AFC%20Bournemouth%20at%20Tottenham%20Hotspur%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401878733",
+    "teams": "Liverpool at Hull City",
+    "date": "2026-12-26",
+    "score": "vs",
+    "status": "Sat, December 26th at 12:30 PM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Liverpool%20at%20Hull%20City%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401878732",
+    "teams": "Manchester City at Newcastle United",
+    "date": "2026-12-26",
+    "score": "vs",
+    "status": "Sat, December 26th at 3:00 PM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Manchester%20City%20at%20Newcastle%20United%20highlights",
     "upvotes": 0,
     "downvotes": 0
   }
