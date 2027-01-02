@@ -1,11 +1,71 @@
 [
   {
-    "id": "401879182",
-    "teams": "Everton at Leeds United",
-    "date": "2027-01-01",
-    "score": "3 - 1",
-    "status": "FT",
-    "highlightUrl": "https://www.youtube.com/results?search_query=Everton%20at%20Leeds%20United%20highlights",
+    "id": "401878728",
+    "teams": "Manchester United at Brighton & Hove Albion",
+    "date": "2027-01-02",
+    "score": "vs",
+    "status": "Sat, January 2nd at 7:30 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Manchester%20United%20at%20Brighton%20%26%20Hove%20Albion%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879185",
+    "teams": "Ipswich Town at Arsenal",
+    "date": "2027-01-02",
+    "score": "vs",
+    "status": "Sat, January 2nd at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Ipswich%20Town%20at%20Arsenal%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879184",
+    "teams": "Crystal Palace at Brentford",
+    "date": "2027-01-02",
+    "score": "vs",
+    "status": "Sat, January 2nd at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Crystal%20Palace%20at%20Brentford%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879181",
+    "teams": "Coventry City at Liverpool",
+    "date": "2027-01-02",
+    "score": "vs",
+    "status": "Sat, January 2nd at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Coventry%20City%20at%20Liverpool%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879179",
+    "teams": "Fulham at Nottingham Forest",
+    "date": "2027-01-02",
+    "score": "vs",
+    "status": "Sat, January 2nd at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Fulham%20at%20Nottingham%20Forest%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401879178",
+    "teams": "Hull City at Sunderland",
+    "date": "2027-01-02",
+    "score": "vs",
+    "status": "Sat, January 2nd at 10:00 AM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Hull%20City%20at%20Sunderland%20highlights",
+    "upvotes": 0,
+    "downvotes": 0
+  },
+  {
+    "id": "401878729",
+    "teams": "Aston Villa at AFC Bournemouth",
+    "date": "2027-01-02",
+    "score": "vs",
+    "status": "Sat, January 2nd at 12:30 PM EST",
+    "highlightUrl": "https://www.youtube.com/results?search_query=Aston%20Villa%20at%20AFC%20Bournemouth%20highlights",
     "upvotes": 0,
     "downvotes": 0
   }
